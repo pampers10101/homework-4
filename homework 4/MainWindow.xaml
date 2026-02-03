@@ -1,0 +1,31 @@
+﻿<Window x:Class="ParallelCalculator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Параллельный калькулятор" Height="400" Width="450">
+    <Grid Margin="10">
+        <StackPanel>
+            <GroupBox Header="Сумма" Margin="0,0,0,10">
+                <StackPanel Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Введите число: " />
+                        <TextBox Name="SumInput" Width="150" Margin="5,0" />
+                    </StackPanel>
+                    <Button Name="SumCalculateBtn" Content="Вычислить сумму" Click="SumButton_Click" Margin="0,5,0,0"/>
+                    <Button Name="SumCancelBtn" Content="Отменить" IsEnabled="False" Click="SumCancel_Click" Margin="0,5,0,0"/>
+                    <TextBlock Name="SumResult" Margin="0,5,0,0" FontWeight="Bold" />
+                </StackPanel>
+            </GroupBox>
+            <GroupBox Header="Разность">
+                <StackPanel Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <Label Content="Введите число: " />
+                        <TextBox Name="DiffInput" Width="150" Margin="5,0" />
+                    </StackPanel>
+                    <Button Name="DiffCalculateBtn" Content="Вычислить разность" Click="DiffButton_Click" Margin="0,5,0,0"/>
+                    <Button Name="DiffCancelBtn" Content="Отменить" IsEnabled="False" Click="DiffCancel_Click" Margin="0,5,0,0"/>
+                    <TextBlock Name="DiffResult" Margin="0,5,0,0" FontWeight="Bold" />
+                </StackPanel>
+            </GroupBox>
+        </StackPanel>
+    </Grid>
+</Window>
